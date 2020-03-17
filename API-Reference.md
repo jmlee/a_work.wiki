@@ -2,7 +2,7 @@
 
 ### D3는 [의미론적 버전 지정법](https://semver.org/)을 사용한다. D3의 버전은 d3.version으로 확인할 수 있다.
 
-# **d3 (core)**
+# **[d3-(core)](https://github.com/jmlee/a_work/wiki/d3-(core))**
 
 ## **Selections**
 
