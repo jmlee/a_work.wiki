@@ -1,6 +1,6 @@
-### D3의 모든 기능은 네임스페이스 d3에 물려있다. D3는 비표준 브라우저와의 호환을 위한 [ Date.now](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/now)와 [Object.create](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/create)를 제외하고는 글로벌 네임스페이스에 아무것도 두지 않는다.
+D3의 모든 기능은 네임스페이스 d3에 물려있다. D3는 비표준 브라우저와의 호환을 위한 [ Date.now](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/now)와 [Object.create](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/create)를 제외하고는 글로벌 네임스페이스에 아무것도 두지 않는다.
 
-### D3는 [의미론적 버전 지정법](https://semver.org/)을 사용한다. D3의 버전은 d3.version으로 확인할 수 있다.
+D3는 [의미론적 버전 지정법](https://semver.org/)을 사용한다. D3의 버전은 d3.version으로 확인할 수 있다.
 
 # **[d3-(core)](https://github.com/jmlee/a_work/wiki/d3-(core))**
 
