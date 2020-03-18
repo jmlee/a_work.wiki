@@ -44,7 +44,7 @@ CSV 파일의 내용에 해당하는 string 을 파싱해서 열 별로 담은 �
 
 ### d3.csv.format(rows)
 
-콤마로 구분된 값 형태의 문자열로 배열 rows 를 변환해서 반환한다. 이 연산자를 parseRows의 반대로 동작한다. 각 열은 개행((\n)으로 구분되고 열별 각 행은 콤마(,)로 구분된다. 콤마나 쌍따옴표("), 개행이 포함된 값은 쌍따옴표를 사용해서 문제를 우회한다.
+콤마로 구분된 값 형태의 문자열로 배열 rows 를 변환해서 반환한다. 이 연산자를 [parseRows](https://github.com/jmlee/a_work/wiki/CSV#d3csvparserowsstring-accessor)의 반대로 동작한다. 각 열은 개행((\n)으로 구분되고 열별 각 행은 콤마(,)로 구분된다. 콤마나 쌍따옴표("), 개행이 포함된 값은 쌍따옴표를 사용해서 문제를 우회한다.
 
 TSV
 ### d3.tsv(url, callback)
@@ -57,7 +57,7 @@ TSV
 
 ### d3.tsv.parseRows(string[, accessor])
 
-csv.parseRows를 참조하라.
+[csv.parseRows](https://github.com/jmlee/a_work/wiki/CSV#d3csvparserowsstring-accessor)를 참조하라.
 
 ### d3.tsv.format(rows)
 
