@@ -61,4 +61,4 @@ TSV
 
 ### d3.tsv.format(rows)
 
-csv.format를 참조하라.
+[csv.format](https://github.com/jmlee/a_work/wiki/CSV#d3csvformatrows)를 참조하라.
