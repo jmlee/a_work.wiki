@@ -38,9 +38,9 @@ CSV 파일의 내용에 해당하는 string 을 파싱해서 열 별로 담은 �
   ["1997", "Ford", "E350", "2.34"],
   ["2000", "Mercury", "Cougar", "2.38"]
 ]
-결과의 값은 언제나 문자열이다. 자동으로 숫자로 변환되지 않는다. 자세한 내용은 parse를 참고하라.
+결과의 값은 언제나 문자열이다. 자동으로 숫자로 변환되지 않는다. 자세한 내용은 [parse](https://github.com/jmlee/a_work/wiki/CSV#d3csvparsestring)를 참고하라.
 
-두 번째 전달인자는 옵션 인자인 accessor 함수다. 이 함수는 해당 열과 색인 인자 두 개를 가지고 CSV 파일의 각 열별로 호출된다. 함수의 반환 값은 반환 데이터 열 배열의 원소를 교채한다. 함수가 null를 반환하면 그 열은 반환 데이터 열 배열에서 제거된다. 이런 면에서 accessor는 반환 데이터 열에 [map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)과 [filter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter) 연산자를 적용하는 작업과 유사하다. accessor 함수는 속성명이 있는 객체로 각 열을 변환하기 위해서 parse를 사용할 때 사용된다.
+두 번째 전달인자는 옵션 인자인 accessor 함수다. 이 함수는 해당 열과 색인 인자 두 개를 가지고 CSV 파일의 각 열별로 호출된다. 함수의 반환 값은 반환 데이터 열 배열의 원소를 교채한다. 함수가 null를 반환하면 그 열은 반환 데이터 열 배열에서 제거된다. 이런 면에서 accessor는 반환 데이터 열에 [map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map)과 [filter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter) 연산자를 적용하는 작업과 유사하다. accessor 함수는 속성명이 있는 객체로 각 열을 변환하기 위해서 [parse](https://github.com/jmlee/a_work/wiki/CSV#d3csvparsestring)를 사용할 때 사용된다.
 
 ### d3.csv.format(rows)
 
@@ -53,7 +53,7 @@ TSV
 
 ### d3.tsv.parse(string)
 
-csv.parse를 참조하라.
+[csv.parse](https://github.com/jmlee/a_work/wiki/CSV#d3csvparsestring)를 참조하라.
 
 ### d3.tsv.parseRows(string[, accessor])
 
