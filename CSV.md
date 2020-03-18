@@ -49,7 +49,7 @@ CSV 파일의 내용에 해당하는 string 을 파싱해서 열 별로 담은 �
 TSV
 ### d3.tsv(url, callback)
 
-d3.csv를 참조하라.
+[d3.csv](https://github.com/jmlee/a_work/wiki/CSV)를 참조하라.
 
 ### d3.tsv.parse(string)
 
