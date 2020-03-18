@@ -313,7 +313,7 @@ dispatch - 등록된 리스너로 이벤트를 전달한다.
 
 ## **Pie**
 
-## **d3.layout.pie - construct a new default pie layout.**
+* d3.layout.pie - construct a new default pie layout.
 
 ## **Stack**
 
@@ -327,7 +327,9 @@ dispatch - 등록된 리스너로 이벤트를 전달한다.
 
 * d3.geo.path - 지도 경로 제네레이터를 새로 생성한다.
 * path.projection - 지도 투영법을 get or set.
-* Projections
+
+## **Projections**
+
 * d3.geo.albers - Albers 등적 원추 투영(Albers equal-area conic projection)을 새로 생성한다.
 * albers.origin - 투영법의 origin get or set****
 * albers.parallels - 투영법의 두개의 기준 paralles를 get or set
