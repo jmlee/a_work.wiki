@@ -1,6 +1,6 @@
 ### d3.csv(url, callback)
 
-값을 콤마로 구분한 파일(CSV)를 HTTP GET으로 url 에 요청한다. 파일 내용은 [RFC4180](https://tools.ietf.org/html/rfc4180)을 따른다고 가정한다. 요청 mime 타입은 "text/csv"이다. 요청이 비동기로 일어나므로 요청이 일어난 후에 바로 메서드가 반한된다. CSV 데이터가 사용가능해지면 callback 가 파싱된 열들을 전달인자로 받아서 호출된다. 에러가 발생하면 콜백함수는 null을 인자로 받아서 호출된다.
+값을 콤마로 구분한 파일(CSV)를 HTTP GET으로 url 에 요청한다. 파일 내용은 [RFC4180](https://tools.ietf.org/html/rfc4180)을 따른다고 가정한다. 요청 mime 타입은 "text/csv"이다. 요청이 비동기로 일어나므로 요청이 일어난 후에 바로 메서드가 반한된다. CSV 데이터가 사용가능해지면 callback 가 [파싱된 열들](https://github.com/jmlee/a_work/wiki/CSV#d3csvparsestring)을 전달인자로 받아서 호출된다. 에러가 발생하면 콜백함수는 null을 인자로 받아서 호출된다.
 
 ### d3.csv.parse(string)
 
