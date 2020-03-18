@@ -20,7 +20,7 @@ XHR은 데이터를 비동기로 불러올 수 있으며 (그래서 데이터를
 
 url 로 HTTP GET 요청을 날린다. "application/json"같은 mime 타입을 두 번째 전달인자로 사용할 수 있다. 요청은 비동기로 동작해서 요청을 연 후에 이 메서드는 바로 반환된다. 데이터가 사용가능해졌을 때, 지정한 callback 이 [XMLHttpRequest](https://www.w3.org/TR/XMLHttpRequest/) 객체를 인자로 받으며 호출된다. 에러가 발생하면 콜백 함수는 null 인자를 받아서 실행된다.
 
-이 메서드는 일반적으로 직접 사용할 일은 없고, 데이터 타입별로 메서드중 하나를 사용한다. 예를 들어 일반 텍스트는 **text**, JSON은 **json**, XML은 **xml**, HTML은 **html**, CSV 파일은 **csv**를 사용한다.
+이 메서드는 일반적으로 직접 사용할 일은 없고, 데이터 타입별로 메서드중 하나를 사용한다. 예를 들어 일반 텍스트는 [text](https://github.com/jmlee/a_work/wiki/Requests#d3texturl-mime-callback), JSON은 **json**, XML은 **xml**, HTML은 **html**, CSV 파일은 **csv**를 사용한다.
 
 ### d3.**text**(url[, mime], callback)
 
